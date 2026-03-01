@@ -1,0 +1,12 @@
+# robots.txt for Batu Fun Camp
+# https://batufuncamp.com
+
+User-agent: *
+Allow: /
+Disallow: /assets/favicon/
+
+# Sitemap
+Sitemap: https://batufuncamp.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
